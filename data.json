@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:29:36.306989+00:00",
+  "generated_at": "2026-12-25T17:44:16.005555+00:00",
   "indicators": {
     "vix": {
       "value": 15.68,
@@ -1060,10 +1060,27 @@
           "value": 57.11000061035156
         }
       ]
+    },
+    "inflation": {
+      "value": 3.11458333333333,
+      "date": "2026-11-01",
+      "src": "BCRP · Nov.2026",
+      "h": []
+    },
+    "gdp": {
+      "value": 2.98333333333333,
+      "date": "2026-11-01",
+      "src": "BCRP · Nov.2026",
+      "h": []
+    },
+    "fx": {
+      "value": 3.42375,
+      "date": "2026-11-01",
+      "src": "BCRP · Nov.2026",
+      "h": []
     }
   },
   "errors": {
-    "bcrp": "Expecting value: line 1 column 1 (char 0)",
     "sbs": "Pendiente de integración verificada con fuente SBS/Profuturo"
   }
 }
